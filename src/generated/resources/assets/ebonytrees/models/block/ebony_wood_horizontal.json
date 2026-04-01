@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column_horizontal",
+  "textures": {
+    "end": "ebonytrees:block/ebony_log",
+    "side": "ebonytrees:block/ebony_log"
+  }
+}

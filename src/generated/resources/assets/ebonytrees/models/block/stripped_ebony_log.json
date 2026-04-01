@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:block/cube_column",
+  "textures": {
+    "end": "ebonytrees:block/stripped_ebony_log_top",
+    "side": "ebonytrees:block/stripped_ebony_log"
+  }
+}

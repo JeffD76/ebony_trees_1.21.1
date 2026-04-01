@@ -1,0 +1,27 @@
+// 1.21.1	2026-03-28T13:27:26.2131273	Tags for minecraft:item mod id ebonytrees
+006b8a72984eb260a51afa8190203762dbab6518 data/c/tags/item/fence_gates.json
+006b8a72984eb260a51afa8190203762dbab6518 data/c/tags/item/fence_gates/wooden.json
+8771ef2049d4b2021d9c1e1d5b1479d707580cd0 data/c/tags/item/leaves.json
+47842617e8b2c18dedbab7c5c9138e8250e35496 data/c/tags/item/saplings.json
+834a29ea8926c3ee13442927b4c15e76d5effb77 data/ebonytrees/tags/item/ebony_logs.json
+73cce12b5e908f9166f052461027f39dd0f2d1ac data/minecraft/tags/item/boats.json
+bda03935643f94375058b26d813748f2d2292ffa data/minecraft/tags/item/buttons.json
+e2f68869c216f877a2e9a561422acc3f6bd42a5f data/minecraft/tags/item/chest_boats.json
+e820f837419eb61701f77e43d9fdd77a00504232 data/minecraft/tags/item/doors.json
+006b8a72984eb260a51afa8190203762dbab6518 data/minecraft/tags/item/fence_gates.json
+1b5574046019377e21ea3c84a46eb3b5fdb2f31c data/minecraft/tags/item/hanging_signs.json
+8771ef2049d4b2021d9c1e1d5b1479d707580cd0 data/minecraft/tags/item/leaves.json
+751002fd6874f8cb0e3e2ea65fa2f3096fe954fd data/minecraft/tags/item/logs.json
+751002fd6874f8cb0e3e2ea65fa2f3096fe954fd data/minecraft/tags/item/logs_that_burn.json
+1b511f7ca16e10803313b1455bed8ac40064490d data/minecraft/tags/item/planks.json
+47842617e8b2c18dedbab7c5c9138e8250e35496 data/minecraft/tags/item/saplings.json
+6037195eb10f7576712b2b419126b0f5140ec814 data/minecraft/tags/item/signs.json
+6d880efd4fb74a4cc5920bf3895302d1f159c0e1 data/minecraft/tags/item/slabs.json
+7872cf29bfa6158644df129b930edef284c94ab8 data/minecraft/tags/item/stairs.json
+d28eb8e2a0a5f37cd1fcdba708dfa83129c3f429 data/minecraft/tags/item/trapdoors.json
+bda03935643f94375058b26d813748f2d2292ffa data/minecraft/tags/item/wooden_buttons.json
+e820f837419eb61701f77e43d9fdd77a00504232 data/minecraft/tags/item/wooden_doors.json
+26e54a38a98f5c260980eeaf04b1684d408d6efa data/minecraft/tags/item/wooden_pressure_plates.json
+6d880efd4fb74a4cc5920bf3895302d1f159c0e1 data/minecraft/tags/item/wooden_slabs.json
+7872cf29bfa6158644df129b930edef284c94ab8 data/minecraft/tags/item/wooden_stairs.json
+d28eb8e2a0a5f37cd1fcdba708dfa83129c3f429 data/minecraft/tags/item/wooden_trapdoors.json

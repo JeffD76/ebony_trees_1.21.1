@@ -1,0 +1,13 @@
+{
+  "variants": {
+    "type=bottom": {
+      "model": "ebonytrees:block/ebony_slab"
+    },
+    "type=double": {
+      "model": "ebonytrees:block/ebony_planks"
+    },
+    "type=top": {
+      "model": "ebonytrees:block/ebony_slab_top"
+    }
+  }
+}

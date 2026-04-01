@@ -1,0 +1,43 @@
+{
+  "values": {
+    "ebonytrees:ebony_slab": {
+      "burn_time": 150
+    },
+    "ebonytrees:ebony_stairs": {
+      "burn_time": 300
+    },
+    "ebonytrees:ebony_door": {
+      "burn_time": 200
+    },
+    "ebonytrees:ebony_trapdoor": {
+      "burn_time": 300
+    },
+    "ebonytrees:ebony_fence": {
+      "burn_time": 300
+    },
+    "ebonytrees:ebony_fence_gate": {
+      "burn_time": 300
+    },
+    "ebonytrees:ebony_pressure_plate": {
+      "burn_time": 300
+    },
+    "ebonytrees:ebony_button": {
+      "burn_time": 100
+    },
+    "ebonytrees:ebony_sapling": {
+      "burn_time": 100
+    },
+    "ebonytrees:ebony_boat": {
+      "burn_time": 1200
+    },
+    "ebonytrees:ebony_sign": {
+      "burn_time": 200
+    },
+    "ebonytrees:ebony_hanging_sign": {
+      "burn_time": 800
+    },
+    "ebonytrees:ebony_chest_boat": {
+      "burn_time": 1500
+    }
+  }
+}
